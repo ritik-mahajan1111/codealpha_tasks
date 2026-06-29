@@ -1,0 +1,13 @@
+.calculator{
+    width:300px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:5px;
+    }
+    
+    input{
+    grid-column:span 4;
+    height:50px;
+    font-size:20px;
+    }
